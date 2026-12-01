@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generated": "2026-10-01T08:17:47.415877",
-  "spdx_list_version": "3.29.0",
-  "total_licenses": 740,
+  "generated": "2026-12-01T18:34:53.964260",
+  "spdx_list_version": "4103e93",
+  "total_licenses": 745,
   "licenses": {
     "0BSD": {
       "name": "BSD Zero Clause License",
@@ -543,6 +543,13 @@
       "is_deprecated": false,
       "obligations_count": 2
     },
+    "BSD-3-Clause-pos-unchanged": {
+      "name": "BSD 3-Clause - position unchanged variant",
+      "category": "permissive",
+      "file": "licenses/json/BSD-3-Clause-pos-unchanged.json",
+      "is_deprecated": false,
+      "obligations_count": 2
+    },
     "BSD-3-Clause": {
       "name": "BSD 3-Clause \"New\" or \"Revised\" License",
       "category": "permissive",
@@ -680,6 +687,13 @@
       "name": "Business Source License 1.1",
       "category": "source_available",
       "file": "licenses/json/BUSL-1.1.json",
+      "is_deprecated": false,
+      "obligations_count": 2
+    },
+    "BaKoMa": {
+      "name": "BaKoMa Fonts Licence",
+      "category": "permissive",
+      "file": "licenses/json/BaKoMa.json",
       "is_deprecated": false,
       "obligations_count": 2
     },
@@ -2321,6 +2335,13 @@
       "is_deprecated": false,
       "obligations_count": 2
     },
+    "HPND-X11": {
+      "name": "Historical Permission Notice and Disclaimer - X11 variant",
+      "category": "permissive",
+      "file": "licenses/json/HPND-X11.json",
+      "is_deprecated": false,
+      "obligations_count": 2
+    },
     "HPND-doc-sell": {
       "name": "Historical Permission Notice and Disclaimer - documentation sell variant",
       "category": "permissive",
@@ -2990,6 +3011,13 @@
       "name": "feh License",
       "category": "permissive",
       "file": "licenses/json/MIT-feh.json",
+      "is_deprecated": false,
+      "obligations_count": 2
+    },
+    "MIT-kdevelop-ideal": {
+      "name": "MIT KDevelop Ideal variant",
+      "category": "permissive",
+      "file": "licenses/json/MIT-kdevelop-ideal.json",
       "is_deprecated": false,
       "obligations_count": 2
     },
@@ -3797,6 +3825,13 @@
       "file": "licenses/json/PDDL-1.0.json",
       "is_deprecated": false,
       "obligations_count": 0
+    },
+    "PDL-Japan-1.0": {
+      "name": "Public Data License 1.0",
+      "category": "permissive",
+      "file": "licenses/json/PDL-Japan-1.0.json",
+      "is_deprecated": false,
+      "obligations_count": 2
     },
     "PHP-3.0": {
       "name": "PHP License v3.0",
